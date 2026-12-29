@@ -1,31 +1,23 @@
-# Office Installer RO — actualizari
+# Office Installer RO 1.1.6
 
-Catalog public si pachete de actualizare pentru Office Installer RO.
+[Descarcă Office Installer RO 1.1.6 pentru Windows 10 și 11](https://raw.githubusercontent.com/stavila0170/office-installer-ro-updates/main/packages/OfficeInstallerRO-1.1.6.exe)
 
-## Descarcare
+Alege ediția Microsoft 365 sau Office, arhitectura, limbile și aplicațiile. Pentru activare ai nevoie de o licență compatibilă. Butonul **Activează** oferă opțiunile disponibile pentru licența ta.
 
-[Descarca OfficeInstallerRO 1.1.1](https://raw.githubusercontent.com/stavila0170/office-installer-ro-updates/main/packages/OfficeInstallerRO-1.1.1.exe)
+## Instalare pe mai multe calculatoare
 
-Aplicatie Windows 10/11 pentru Microsoft 365 si Office LTSC. Selectie editie,
-limbi, arhitectura si aplicatii; cache reutilizabil; progres; dezinstalare
-MSI/Click-to-Run cu lista confirmata si avertizare pentru documentele nesalvate.
-Licenta Office corespunzatoare este necesara. Aplicatia nu activeaza Office.
+1. Pe primul PC, apasă **Descarcă local…** și alege unde să salvezi pachetul. Așteaptă mesajul „Gata”.
+2. Copiază pe fiecare PC executabilul și întregul folder creat de aplicație, păstrându-i numele. Pune-le unul lângă celălalt.
+3. Alege aceeași ediție, aceeași arhitectură și limbile descărcate. Apasă **Instalare rapidă**. Aplicația caută automat pachetul lângă executabil. Pentru altă locație, folosește **Sursă locală…**.
 
-## Actualizari
+În versiunea 1.1.6, aplicația poate recunoaște fișierele Office și prin descriptorii Microsoft dacă lipsesc metadatele aplicației. Dacă pachetul este incomplet, consultă jurnalul pentru a vedea ce lipsește. Pachetul de actualizare al aplicației nu include fișierele Office.
 
-Din Actualizari... poti verifica imediat sau dezactiva verificarea automata.
-Implicit verifica la pornire cand au trecut 24h si apoi la 24h cat aplicatia este
-deschisa. O editie Office noua apare dupa includerea identificatorului si canalului
-corect in catalog; nu trebuie recompilat EXE-ul pentru o simpla editie noua.
+## Actualizări
 
-Un EXE nou se instaleaza numai dupa confirmare. Se verifica SHA-256, numele si
-versiunea assembly-ului. Aplicatia se inchide si redeschide, iar EXE-ul vechi este
-pastrat intr-o copie .previous. Actualizarea aplicatiei nu instaleaza Office.
-Executabilele nu sunt semnate cu certificat de editor.
+În **Actualizări…** poți verifica imediat sau dezactiva verificarea automată. În mod implicit, verificarea se face la pornire dacă au trecut 24 de ore și apoi la fiecare 24 de ore cât timp aplicația este deschisă. Pentru versiunile 1.0.x, descarcă manual executabilul de mai sus.
 
-Catalogul este [updates.json](updates.json), iar pachetele sunt in packages/.
-Sursele de recuperare si backupurile sunt pastrate separat, in destinatii private.
-Acest repository nu contine configuratii, jurnale sau date private ale utilizatorului.
+Aplicația verifică SHA-256, numele și versiunea executabilului. Actualizarea cere confirmare și păstrează o copie a executabilului anterior. Executabilele nu sunt semnate cu un certificat de editor.
 
-Pentru versiuni 1.0.x, prima instalare a 1.1.1 se face manual, deoarece aplicatia
-veche nu include updaterul.
+SHA-256 pentru 1.1.6 `49e40ed61a9f8af5b438739b8912853c616bedf94254f2c0408f94a6fa13f79c`
+
+[Catalogul de actualizări](updates.json) · [Pachete publicate](packages/)
