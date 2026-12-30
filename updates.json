@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "applicationId": "OfficeInstallerRO",
-  "version": "1.2.1",
-  "downloadUrl": "https://raw.githubusercontent.com/stavila0170/office-installer-ro-updates/main/packages/OfficeInstallerRO-1.2.1.exe",
-  "sha256": "574abbd93b9fbe4a97aa83e7939e4402ca6468abb9cc98e94432d49540dc2dfc",
+  "version": "1.2.2",
+  "downloadUrl": "https://raw.githubusercontent.com/stavila0170/office-installer-ro-updates/main/packages/OfficeInstallerRO-1.2.2.exe",
+  "sha256": "fd105b1ac756a13ffd3d72b613985d3ed95e198cd926dcd17ef16aea59ea49f0",
   "catalogRevision": 1,
-  "updatedUtc": "2026-12-30T08:41:19Z",
+  "updatedUtc": "2026-12-30T08:44:35Z",
   "products": [
     {
       "Name": "Microsoft 365 Apps pentru intreprinderi",
