@@ -1,10 +1,12 @@
-# Office Installer RO 1.2.6
+# Office Installer RO 1.2.7
 
-[Descarcă Office Installer RO 1.2.6 pentru Windows 10 și 11](https://raw.githubusercontent.com/stavila0170/office-installer-ro-updates/main/packages/OfficeInstallerRO-1.2.6.exe)
+[Descarcă Office Installer RO 1.2.7 pentru Windows 10 și 11](https://raw.githubusercontent.com/stavila0170/office-installer-ro-updates/main/packages/OfficeInstallerRO-1.2.7.exe)
 
 Alege ediția Microsoft 365 sau Office, arhitectura, limbile și aplicațiile. Pentru activare ai nevoie de o licență compatibilă. Butonul **Activează** oferă opțiunile disponibile pentru licența ta.
 
-În 1.2.6, caută stația în **La distanță** după nume, număr sau ID. Un rezultat unic se selectează automat. Dacă agentul rămâne ocupat, apasă **Repornește agentul Mesh** și confirmă stația. Sesiunile și comenzile active pot fi întrerupte. Calculatorul rămâne pornit. Ai nevoie de drepturi de consolă. După acceptare, aplicația așteaptă reconectarea și citește automat inventarul aceleiași stații, cu o limită de 90 de secunde. Repornirea nu se repetă automat.
+În 1.2.7, deschide **La distanță** și scrie numărul, numele sau ID-ul calculatorului în câmpul din stânga listei. Sugestiile apar sub câmp. Alege cu un clic sau cu ↑, ↓ și Enter. Un rezultat unic se selectează automat. Apasă **×** sau Esc pentru a goli căutarea. Stațiile online au fundal verde deschis, iar cele offline au fundal gri.
+
+Dacă agentul rămâne ocupat, apasă **Repornește agentul Mesh** și confirmă stația. Sesiunile și comenzile active pot fi întrerupte. Calculatorul rămâne pornit. Ai nevoie de drepturi de consolă. După acceptare, aplicația așteaptă reconectarea și citește automat inventarul aceleiași stații, cu o limită de 90 de secunde. Repornirea nu se repetă automat.
 
 ## Administrare pe Windows x64
 
@@ -38,6 +40,6 @@ Din versiunea 1.1.6, aplicația poate recunoaște fișierele Office și prin des
 
 Aplicația verifică SHA-256, numele și versiunea executabilului. Actualizarea cere confirmare și păstrează o copie a executabilului anterior. Executabilele nu sunt semnate cu un certificat de editor.
 
-SHA-256 pentru 1.2.6 `d39a4238f402dc5f519b2bdcd534e060dcb872fce67b58a28652c3a2fd24ad5d`
+SHA-256 pentru 1.2.7 `b90bbcc28be846a9debfcaa51ffeef3e4f2a739fc2239f5cfd3182428fbd41df`
 
 [Catalogul de actualizări](updates.json) · [Pachete publicate](packages/)
