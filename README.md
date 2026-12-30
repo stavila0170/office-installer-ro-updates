@@ -1,6 +1,6 @@
-# Office Installer RO 1.2.0
+# Office Installer RO 1.2.1
 
-[Descarcă Office Installer RO 1.2.0 pentru Windows 10 și 11](https://raw.githubusercontent.com/stavila0170/office-installer-ro-updates/main/packages/OfficeInstallerRO-1.2.0.exe)
+[Descarcă Office Installer RO 1.2.1 pentru Windows 10 și 11](https://raw.githubusercontent.com/stavila0170/office-installer-ro-updates/main/packages/OfficeInstallerRO-1.2.1.exe)
 
 Alege ediția Microsoft 365 sau Office, arhitectura, limbile și aplicațiile. Pentru activare ai nevoie de o licență compatibilă. Butonul **Activează** oferă opțiunile disponibile pentru licența ta.
 
@@ -11,7 +11,7 @@ Alege ediția Microsoft 365 sau Office, arhitectura, limbile și aplicațiile. P
 **La distanță** folosește un portal MeshCentral de încredere și o stație administrată cu agent Windows online, PowerShell 5.1 x64 și drept de **Run Commands** cu răspuns. Nu este necesar kitul de imprimante.
 
 1. Pentru Microsoft Office alege în fereastra principală ediția, arhitectura, limbile și aplicațiile. Lasă debifate opțiunile de dezinstalare.
-2. Apasă **La distanță…**, introdu adresa HTTPS a portalului, utilizatorul, parola și codul 2FA dacă este necesar. Apasă **Conectează**. Datele de acces nu se salvează pe disc.
+2. Apasă **La distanță…**. Dacă există profiluri PRINT Control în contul Windows curent, ultimul portal este selectat automat. Verifică adresa, introdu codul 2FA dacă este cerut și apasă **Conectează**. Office Installer folosește contul salvat pentru acel portal, fără a afișa sau salva o copie a parolei. În PRINT Control trebuie să fi folosit **Reține utilizatorul și parola pentru acest portal**. Pentru introducere manuală, debifează **Folosește contul salvat în PRINT Control**.
 3. Alege un calculator online și apasă **Verifică stația**. Compară numele Windows cu stația dorită.
 4. Alege **Instalează Microsoft Office** sau o acțiune ONLYOFFICE. Verifică din nou calculatorul în confirmare. Stația are nevoie de Internet pentru descărcări. Instalarea prin Mesh nu transferă pachetul din cache-ul operatorului.
 5. Așteaptă confirmarea. Dacă se întrerupe conexiunea, operația poate continua. Reconectează-te și verifică inventarul înainte de a repeta.
@@ -36,6 +36,6 @@ Din versiunea 1.1.6, aplicația poate recunoaște fișierele Office și prin des
 
 Aplicația verifică SHA-256, numele și versiunea executabilului. Actualizarea cere confirmare și păstrează o copie a executabilului anterior. Executabilele nu sunt semnate cu un certificat de editor.
 
-SHA-256 pentru 1.2.0 `20d615f123ad326795e1d3e9d3b4f4935e55228330cc091c27ab062685560d87`
+SHA-256 pentru 1.2.1 `574abbd93b9fbe4a97aa83e7939e4402ca6468abb9cc98e94432d49540dc2dfc`
 
 [Catalogul de actualizări](updates.json) · [Pachete publicate](packages/)
