@@ -1,10 +1,10 @@
-# Office Installer RO 1.2.3
+# Office Installer RO 1.2.4
 
-[Descarcă Office Installer RO 1.2.3 pentru Windows 10 și 11](https://raw.githubusercontent.com/stavila0170/office-installer-ro-updates/main/packages/OfficeInstallerRO-1.2.3.exe)
+[Descarcă Office Installer RO 1.2.4 pentru Windows 10 și 11](https://raw.githubusercontent.com/stavila0170/office-installer-ro-updates/main/packages/OfficeInstallerRO-1.2.4.exe)
 
 Alege ediția Microsoft 365 sau Office, arhitectura, limbile și aplicațiile. Pentru activare ai nevoie de o licență compatibilă. Butonul **Activează** oferă opțiunile disponibile pentru licența ta.
 
-În 1.2.3, **Verifică stația** trimite doar cererea de inventar și încheie blocul PowerShell astfel încât agentul MeshCentral să poată răspunde fără să aștepte date suplimentare. Dacă stația nu răspunde în 45 de secunde, reconectează portalul și verifică din nou inventarul.
+În 1.2.4, **Verifică stația** poate citi inventarul Windows x64 și prin PowerShell pe 32 de biți. Dacă agentul MeshCentral semnalează că este ocupat, aplicația te anunță imediat și păstrează conexiunea. Așteaptă terminarea comenzii active și apasă din nou **Verifică stația**.
 
 ## Administrare pe Windows x64
 
@@ -38,6 +38,6 @@ Din versiunea 1.1.6, aplicația poate recunoaște fișierele Office și prin des
 
 Aplicația verifică SHA-256, numele și versiunea executabilului. Actualizarea cere confirmare și păstrează o copie a executabilului anterior. Executabilele nu sunt semnate cu un certificat de editor.
 
-SHA-256 pentru 1.2.3 `0b1e50f57a9f198381ee4913e9a247b8fe5d38ee5e852fe3f2798f53ae1702fe`
+SHA-256 pentru 1.2.4 `8f0464d500070116dd09eb3ef6c80d092bf6b6c8f6e34963e70e55d8d1c62b99`
 
 [Catalogul de actualizări](updates.json) · [Pachete publicate](packages/)
